@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Password Toggle</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+         <h1>JavaScript <br><span> Password Toggle</span></h1>
+    </div>
+    <div class="inputbox">
+        <input type="password" id="password" placeholder="Enter your password" id="password";>
+        <span class="toggle" onclick="togglePassword()"></span>
+        <img src="eye-close.png" id="eyeIcon" alt="Toggle Password Visibility" onclick="togglePassword()">
+     
+    </div>
+    <script src="script.js"></script>
+    <script>
+        function togglePassword() {
+            const passwordField = document.getElementById('password');
+            const eyeIcon = document.getElementById('eyeIcon');
+            const toggleText = document.querySelector('.toggle');
+
+            if (passwordField.type === 'password') {
+                passwordField.type = 'text';
+                eyeIcon.src = 'eye-open.png'; 
+             
+            } else {
+                passwordField.type = 'password';
+                eyeIcon.src = 'eye-close.png'; 
+            
+            }
+        }
+    </script>
+</body>
+</html>
